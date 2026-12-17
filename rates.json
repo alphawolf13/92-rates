@@ -1,8 +1,8 @@
 {
-  "rate30": 7.23,
-  "rate15": 6.51,
-  "asOf": "Dec 10, 2026",
-  "asOfISO": "2026-12-10",
+  "rate30": 7.15,
+  "rate15": 6.55,
+  "asOf": "Dec 17, 2026",
+  "asOfISO": "2026-12-17",
   "source": "Freddie Mac PMMS via FRED",
-  "updated": "2026-12-16T22:25:34Z"
+  "updated": "2026-12-17T19:26:25Z"
 }
